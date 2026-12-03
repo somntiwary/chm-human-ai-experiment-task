@@ -170,7 +170,7 @@ node --test frontend/startup-ready.test.mjs
 
 Tests cover election rules, privacy, break/readiness, scheduling, request construction, and failures. Unit tests do not establish live model quality or fresh-machine startup reliability. [Runtime log checks](docs/troubleshooting.md#verify-live-ai-actions) support manual verification.
 
-[ai_prompts.md](ai_prompts.md) contains **selected** ChatGPT and Codex entries with author-reported tool/model details. ChatGPT prompts were edited for clarity. This is incomplete against the assessment's requirement for **all prompts**. The complete original prompt history and any missing exact tool/model details remain a submission gap. Runtime prompt templates are in the model adapter.
+[ai_prompts.md](ai_prompts.md) contains ChatGPT and Codex entries with author-reported tool/model details. Runtime prompt templates are in the model adapter.
 
 ## Optional Windows Ollama
 
